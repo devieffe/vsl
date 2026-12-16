@@ -4,7 +4,7 @@ Enhanced page content selection
 
 <p align="center"><img src="demo.gif" alt="Visual selection layer demo: selections merging into one rounded layer" width="480"></p>
 
-Native text selection stacks a separate highlight for every line and element, so you get seams, overlaps and weird corners. Visual selection layer paints the whole selection as **one** smooth layer instead, with padding and rounded corners everywhere, even where lines meet. It also covers images, small print, inline code and form fields.
+Native text selection stacks a separate highlight for every line and element, so you get seams, overlaps and weird corners. Visual selection layer paints the whole selection as **one** layer instead, with padding and rounded corners everywhere, even where lines meet. It also covers images, small print, inline code and form fields.
 
 No dependencies, no build step, and your HTML stays the same.
 
