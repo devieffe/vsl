@@ -4,7 +4,7 @@ Enhanced page content selection
 
 <p align="center"><img src="demo.gif" alt="Visual selection layer demo: selections merging into one rounded layer" width="480"></p>
 
-Native text selection stacks a separate highlight for every line and element, so you get seams, overlaps and weird corners. Visual selection layer paints the whole selection as **one** layer instead, with padding and rounded corners everywhere, even where lines meet. It also covers images, small print, inline code and form fields.
+Native text selection stacks a separate highlight for every line and element, so you get seams, overlaps and weird corners. Visual selection layer paints the whole selection as **one** smooth layer instead, with padding and rounded corners everywhere, even where lines meet. It also covers images, small print, inline code and form fields.
 
 No dependencies, no build step, and your HTML stays the same.
 
@@ -87,6 +87,10 @@ from the chosen file; there are no wrapper or index files.
 
 Recent Chrome, Edge, Safari & more.
 
+## Buy
+
+VisualSelectionLayer is free for personal, educational and other noncommercial use. Buy a license to use it in **commercial projects** and support ongoing development: [Buy VisualSelectionLayer](https://devieffe.gumroad.com/l/visual-selection-layer).
+
 ## License
 
-[PolyForm Noncommercial 1.0.0](LICENSE.md): free for personal, educational and other noncommercial use.
+[PolyForm Noncommercial 1.0.0](LICENSE.md): free for personal, educational and other noncommercial use. For commercial projects, [buy a license](https://devieffe.gumroad.com/l/visual-selection-layer).

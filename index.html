@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>VisualSelectionLayer | seamless web content selection layer</title>
+    <title>VisualSelectionLayer | one smooth layer for page selection</title>
     <meta name="description" content="Draws the whole page selection as one smooth layer with padding and rounded corners, even where lines meet. No dependencies, your HTML stays the same.">
     <meta name="author" content="Dev Ieffe">
     <meta name="copyright" content="© 2026 Dev Ieffe. VisualSelectionLayer. Licensed under PolyForm Noncommercial 1.0.0.">
@@ -19,7 +19,7 @@
     <meta property="og:site_name" content="VisualSelectionLayer">
     <meta property="og:locale" content="en_US">
     <meta property="og:url" content="https://devieffe.github.io/vsl/">
-    <meta property="og:title" content="VisualSelectionLayer | seamless web content selection layer">
+    <meta property="og:title" content="VisualSelectionLayer | one smooth layer for page selection">
     <meta property="og:description" content="One smooth selection layer with padding and rounded corners. No dependencies, your HTML stays the same.">
     <meta property="og:image" content="https://devieffe.github.io/vsl/demo-ml.gif">
     <meta property="og:image:secure_url" content="https://devieffe.github.io/vsl/demo-ml.gif">
@@ -30,7 +30,7 @@
 
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://devieffe.github.io/vsl/">
-    <meta name="twitter:title" content="VisualSelectionLayer | seamless web content selection layer">
+    <meta name="twitter:title" content="VisualSelectionLayer | one smooth layer for page selection">
     <meta name="twitter:description" content="One smooth selection layer with padding and rounded corners. No dependencies, your HTML stays the same.">
     <meta name="twitter:image" content="https://devieffe.github.io/vsl/demo-ml.gif">
     <meta name="twitter:image:alt" content="Selections across text, photos and small print merging into one rounded layer">
@@ -50,7 +50,7 @@
             "@type": "WebPage",
             "@id": "https://devieffe.github.io/vsl/#webpage",
             "url": "https://devieffe.github.io/vsl/",
-            "name": "VisualSelectionLayer | seamless web content selection layer",
+            "name": "VisualSelectionLayer | one smooth layer for page selection",
             "description": "Paints the whole page selection as one smooth layer with padding and rounded corners, even where lines meet. No dependencies, your HTML stays the same.",
             "inLanguage": "en",
             "isPartOf": { "@id": "https://devieffe.github.io/vsl/#website" },
@@ -89,6 +89,42 @@
       }
     </script>
     <link rel="stylesheet" href="style.css">
+    <style>
+      /* CodePen embed area (below header) */
+      .codepen-frame,
+      .codepen-consent {
+        background: #e5e5e5;
+      }
+      .codepen-frame > .codepen {
+        color: #6b6b6b;
+      }
+      .codepen-frame > .codepen a {
+        color: inherit;
+      }
+      @media (max-width: 480px) {
+        [aria-labelledby="why"] > .grid p {
+          display: none;
+        }
+      }
+      #buy {
+        padding-block: calc(var(--spacing) * 24);
+      }
+      #buy .lead {
+        margin-top: calc(var(--spacing) * 8);
+      }
+      #buy .lead + div {
+        margin-top: calc(var(--spacing) * 8 + 10px);
+      }
+      .buy-btn {
+        border: 1px solid var(--color-ink);
+        background: #e5e5e5;
+        color: var(--color-ink);
+      }
+      .buy-btn:hover {
+        background: #ff2d87;
+        color: var(--color-white);
+      }
+    </style>
   </head>
   <body class="pt-(--bar-h)">
     <a class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-30 focus:rounded-xl focus:bg-ink focus:px-5 focus:py-3 focus:font-bold focus:text-white" href="#main">Skip to content</a>
@@ -103,7 +139,7 @@
           <ul class="flex -translate-y-2 text-ink flex-col gap-[28px] pt-7 pb-5 transition-transform duration-300 ease-out group-data-open:translate-y-0 motion-reduce:transition-none sm:translate-y-0 sm:flex-row sm:items-center sm:gap-8.5 sm:p-0 sm:transition-none">
             <li><a href="#try">Demo</a></li>
             <li><a href="#install">Install</a></li>
-            <li><a href="https://github.com/devieffe/vsl" rel="noopener">GitHub</a></li>
+            <li><a class="font-bold" href="#buy">Buy</a></li>
           </ul>
         </div>
       </nav>
@@ -115,8 +151,8 @@
           <h1 id="hero-title" class="text-h1/[1.08] font-black tracking-[-0.01em]">Make every selection <span class="hidden min-[1120px]:inline">look</span><span class="min-[1120px]:hidden">visually</span> designed</h1>
           <p class="order-2 mt-20 text-hero/[1.5] max-[720px]:mt-10 min-[1025px]:order-none min-[1025px]:mt-12">Turn the browser’s patchy highlight into a smooth, padded, soft layer. Single script, easy install, zero dependencies.</p>
           <div class="order-2 mt-15 flex justify-center gap-[0.9em] text-btn *:whitespace-nowrap min-[1025px]:order-none min-[1025px]:justify-start">
-            <a class="btn bg-under-ink px-[1.5em] text-white" href="#try">Try it free</a>
-            <a class="btn" href="https://github.com/devieffe/vsl" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>See on GitHub</a>
+            <a class="btn buy-btn px-[1.5em]" href="#try">Try it free</a>
+            <a class="btn" href="https://devieffe.gumroad.com/l/visual-selection-layer" rel="noopener">Buy it now</a>
           </div>
         </div>
         <figure class="order-1 mx-auto mt-16 w-full self-start min-[1025px]:order-none min-[1025px]:mt-6 min-[721px]:max-[1024px]:w-[90%]">
@@ -189,6 +225,14 @@
 &lt;VisualSelectionLayer vars={{ color: "#d4f53c" }} /&gt;</code></pre><button class="copy" type="button" aria-label="Copy code"><svg class="idle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><svg class="done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></button></div>
             <p>Copy react/VisualSelectionLayer.js into your project.</p>
           </div>
+        </div>
+      </section>
+
+      <section class="wrap mt-20 border rounded-[18px] px-[var(--content-gutter)] text-center" id="buy" aria-labelledby="buy-title">
+        <h2 id="buy-title">Buy it now</h2>
+        <p class="lead mx-auto">VisualSelectionLayer is free for personal, educational and other noncommercial use. Buy a license to use it in <strong>commercial projects</strong> and support ongoing development.</p>
+        <div class="mb-2 flex justify-center gap-[0.9em] text-btn *:whitespace-nowrap">
+          <a class="btn buy-btn px-[1.5em]" href="https://devieffe.gumroad.com/l/visual-selection-layer" rel="noopener">Buy VisualSelectionLayer</a>
         </div>
       </section>
     </main>
