@@ -87,6 +87,10 @@ from the chosen file; there are no wrapper or index files.
 
 Recent Chrome, Edge, Safari & more.
 
+## Buy
+
+VisualSelectionLayer is free for personal, educational and other noncommercial use. Buy a license to use it in **commercial projects** and support ongoing development: [Buy VisualSelectionLayer](https://devieffe.gumroad.com/l/visual-selection-layer).
+
 ## License
 
-[PolyForm Noncommercial 1.0.0](LICENSE.md): free for personal, educational and other noncommercial use.
+[PolyForm Noncommercial 1.0.0](LICENSE.md): free for personal, educational and other noncommercial use. For commercial projects, [buy a license](https://devieffe.gumroad.com/l/visual-selection-layer).
